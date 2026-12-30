@@ -1,5 +1,12 @@
 # Neo4j Email Thread Similarity
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-5-4581C3?logo=neo4j&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-all--MiniLM--L6--v2-yellow)
+![Vector Search](https://img.shields.io/badge/Vector%20Search-384D-8A2BE2)
+![License](https://img.shields.io/github/license/Rishy-09/neo4j-email-thread-similarity)
+![Last Commit](https://img.shields.io/github/last-commit/Rishy-09/neo4j-email-thread-similarity)
+
 Semantic email retrieval using Sentence Transformers, Neo4j relationship embeddings, and native vector search.
 
 The project generates a synthetic email network, embeds message content with `all-MiniLM-L6-v2`, stores emails as relationships in Neo4j, and retrieves semantically similar messages using cosine similarity.
